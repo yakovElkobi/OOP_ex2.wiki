@@ -1,26 +1,14 @@
-| Level| Grade | Moves |
-| ------|:-----------:| ------ |
-| 0 | 147 | 272  |
-| 1 | 578 | 541 |  
-| 2 | 275 | 272 |
-| 3 | 867 | 551 |
-| 4 | 327 | 273 |
-| 5 | 672 | 546 |
-| 6 | 79 | 272 |  
-| 7 | 424 | 544 |
-| 8 | 130 | 275 |
-| 9 | 442 | 546 |
-| 10 | 210 | 272 |
-| 11 | 2236 | 549 |  
-| 12 | 79 | 274 |
-| 13 | 442 | 548 |
-| 14 | 130 | 274 |
-| 15 | 322 | 547 |
-| 16 | 193 | 273 |  
-| 17 | 988 | 551 |
-| 18 | 40 | 275 |
-| 19 | 286 | 550 |
-| 20 | 166 | 263 |  
-| 21 | 173 | 552 |
-| 22 | 240 | 275 |
-| 23 | 567 | 551 |
+### Welcome to the Pokemon game wiki !
+
+This assignment based on previous assignments in an object-oriented programming course and on the realization of a directed and weighted graph. The assignment made up of two parts :
+
+- Part A - Realization of a weighted and directed graph and algorithms which operate on the graph.
+
+- Part B - Build, design, interface in front of a server and solve the Pokemon game.
+
+Our project represents a game,The game contains 24 unique levels [0,23] with a different scenario in each level. The player receives information through the server's API in JSON format about the the Directed Weighted Graph, where it's nodes and edges are located. The user also receives on which edge the Pokemons are currently on. Each level the player has different number of agents which the player can control and use to catch the Pokemons. are caught only if the agent passes near them on the edge that they're located on. 
+that your characters the agents have to "eat" As many Pokemons as possible.
+
+The project includes a GUI that appears in the game.
+
+We hope you enjoy!
