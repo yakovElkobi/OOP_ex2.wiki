@@ -13,7 +13,7 @@ The functions:
 | getV() | Returns a pointer for the all nodes in graph |
 | getE(int node_id) | Returns a pointer for the all the edges getting out of the given node |
 | removeNode(int key) | Remove the given node by key |
-| removeEdge(int src, int dest) | Remove the edge from the graph between the tow nodes |
+| removeEdge(int src, int dest) | Remove the edge from the graph between the two nodes |
 | nodeSize() | Returns the number of nodes in the graph |
 | edgeSize() | Returns the number of edges in the graph |
 | getMC() | Returns the Mode Count |
