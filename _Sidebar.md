@@ -12,3 +12,5 @@
 * [GraphJsonDeserializer](https://github.com/yakovElkobi/OOP_ex2/wiki/GraphJsonDeserializer)
 
 **Part-B**
+
+* [Classes](https://github.com/yakovElkobi/OOP_ex2/wiki/Classes)
