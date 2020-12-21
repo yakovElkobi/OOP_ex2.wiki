@@ -1,4 +1,7 @@
 ## Explanation of the classes we write in part-B:
+* Algorithm solution of the game:   
+In method init we put all agant next the pokemon.<br>
+In method moveAgant Passes on the list of agants and the list of pokemons and check by shortPath which agant the most close to pokemon and Send him.  
 
 - **Ex2** - The main class , represents the initialization of the graph, running the game and the algorithm to calculation and find the fastest way of earning much points as it can.
 - **Arena** - This class represents a multi Agents Arena which move on a graph - grabs Pokemons.
