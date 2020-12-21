@@ -50,3 +50,6 @@
 
 |  ![](https://github.com/yakovElkobi/OOP_ex2/blob/master/resources/game1.jpg) | ![](https://github.com/yakovElkobi/OOP_ex2/blob/master/resources/game2.jpg)| 
 | ------------- | ------------- |
+
+## When the game ended popup window: (with garde and moves)  
+![popupWindow](https://github.com/yakovElkobi/OOP_ex2/blob/master/resources/gameEnd.jpg)
