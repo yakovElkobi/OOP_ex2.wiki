@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/yakovElkobi/OOP_ex2/wiki)
 
-**Part-1**
+**Part-A**
 
 * [DW_Graph_Algo](https://github.com/yakovElkobi/OOP_ex2/wiki/DW_Graph_Algo)
 * [DWGraph_DS](https://github.com/yakovElkobi/OOP_ex2/wiki/DWGraph_DS)
@@ -11,4 +11,4 @@
 * [GeoLocation](https://github.com/yakovElkobi/OOP_ex2/wiki/GeoLocation)
 * [GraphJsonDeserializer](https://github.com/yakovElkobi/OOP_ex2/wiki/GraphJsonDeserializer)
 
-**Part-2**
+**Part-B**
