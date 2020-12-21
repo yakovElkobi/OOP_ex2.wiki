@@ -1,7 +1,5 @@
-### NodeData
-
 This class we implements the interface - node_data.  
-The functions:
+- The functions:
 
 | Name | Description |
 |------|-------------|
