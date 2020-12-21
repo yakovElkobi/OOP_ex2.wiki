@@ -14,5 +14,5 @@
 **Part-B**
 
 * [Classes](https://github.com/yakovElkobi/OOP_ex2/wiki/Classes)
-
+* [Gui](https://github.com/yakovElkobi/OOP_ex2/wiki/Gui)
 * [Grades](https://github.com/yakovElkobi/OOP_ex2/wiki/Grades)
