@@ -1,5 +1,5 @@
 This class we implements the interface - edge_data.  
-The functions:
+- The functions:
 
 | Name | Description |
 |------|-------------|
