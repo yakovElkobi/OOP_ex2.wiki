@@ -1,5 +1,3 @@
-### DW_Graph_Algo
-
 This class we implements the interface - dw_graph_algorithms.  
 The functions:
 
