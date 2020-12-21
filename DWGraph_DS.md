@@ -1,5 +1,3 @@
-### DWGraph_DS
-
 This class we implements the interface - directed_weighted_graph.  
 The functions:
 
